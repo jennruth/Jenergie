@@ -94,6 +94,9 @@ export async function agentResponse(request, fetchPage, fetchAsset) {
 
   const url = new URL(request.url);
   const route = url.pathname === "/" ? "/" : url.pathname.replace(/\/$/, "");
+  if (route === "/book") {
+    return new Response(null, { status: 302, headers: { Location: "https://l.fresha.com/36vvgct79" } });
+  }
   if (url.pathname === "/sitemap.xml") {
     return finish(new Response(sitemapXml()), request, { type: "application/xml" });
   }

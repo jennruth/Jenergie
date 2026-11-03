@@ -25,6 +25,20 @@ async function asset(input) {
 }
 function serve(input) { return worker.fetch(input, { ASSETS: { fetch: asset } }, context); }
 
+test("booking shortcut redirects both URL forms and exports a GitHub Pages fallback", async () => {
+  for (const path of ["/book", "/book/"]) {
+    for (const method of ["GET", "HEAD"]) {
+      const response = await serve(request(path, "text/html", method));
+      assert.equal(response.status, 302);
+      assert.equal(response.headers.get("Location"), "https://l.fresha.com/36vvgct79");
+    }
+  }
+  const html = await readFile(new URL("../github-pages/book/index.html", import.meta.url), "utf8");
+  assert.match(html, /http-equiv="refresh" content="0; url=https:\/\/l\.fresha\.com\/36vvgct79"/);
+  assert.match(html, /<a href="https:\/\/l\.fresha\.com\/36vvgct79">Continue to booking<\/a>/);
+  assert.match(html, /name="robots" content="noindex, follow"/);
+});
+
 test("negotiates according to RFC 9110 qualities, exclusions, parameters and wildcards", () => {
   for (const [accept, expected] of [
     [null, "text/html"], ["", null], ["*/*", "text/html"],
