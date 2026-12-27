@@ -80,7 +80,7 @@ export default function TreatmentsPage() {
         <h2>Not only for athletes</h2>
         <div>
           <p>Sports massage may be useful if exercise leaves your muscles feeling tight, but it can also help with stiffness linked to work, travel and everyday routines. Jenni takes your activity, work and day-to-day life into account rather than using the same treatment for everyone.</p>
-          <p>If you are unsure which appointment to choose, contact Jenni before arranging a session. She can explain the options and whether an initial appointment would be the best place to start.</p>
+          <p>New clients should start with Initial Assessment &amp; Treatment, so Jenni can understand what you need and plan your treatment properly. If you are unsure, contact Jenni before arranging a session and she will happily talk you through the options.</p>
           <a className="button button-dark" href="/prices/">View prices <span aria-hidden="true">↗</span></a>
         </div>
       </section>

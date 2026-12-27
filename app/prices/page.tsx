@@ -28,7 +28,7 @@ export default function PricesPage() {
             </div>
             <div className="price-list">
               <div className="price-row">
-                <div><strong>Initial Assessment &amp; Treatment</strong><small>For your first visit</small></div>
+                <div><strong>Initial Assessment &amp; Treatment</strong><small>New clients: start here</small></div>
                 <span>60 min</span><b>£45</b>
               </div>
               <div className="price-row">
@@ -52,7 +52,7 @@ export default function PricesPage() {
       <section>
         <h2>Not sure what to choose?</h2>
         <div>
-          <p>Your first sports massage appointment is 60 minutes, allowing time to discuss what you would like help with before treatment begins. Focused Sports Massage is 30 minutes for one area, Sports Massage is 60 minutes for one or two related areas, and Extended Sports Massage is 90 minutes when you would like that bit longer.</p>
+          <p>New clients should start with Initial Assessment &amp; Treatment. It is 60 minutes, allowing time to discuss what you would like help with, look at how you move and agree a plan before treatment begins. Sports Massage is the regular 60-minute appointment once Jenni knows you. Focused Sports Massage is 30 minutes for one area, Sports Massage is 60 minutes for one or two related areas, and Extended Sports Massage is 90 minutes when you would like that bit longer.</p>
           <p>Contact Jenni if you would like to talk through the options. Sending a message is an enquiry, and your appointment is confirmed directly with Jenni.</p>
           <a className="button button-dark" href={bookingUrl}>Book now <span aria-hidden="true">↗</span></a>
         </div>

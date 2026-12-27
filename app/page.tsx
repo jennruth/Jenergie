@@ -139,7 +139,7 @@ export default function Home() {
           <p className="eyebrow"><span className="pulse" /> Sports massage · Higham Ferrers</p>
           <h1 className="tagline-heading">Energy for your body.<br /><em>Care for your muscles.</em></h1>
           <p className="hero-intro">
-            Tailored sports massage therapy with Jenni in Higham Ferrers, near Rushden, for clients across North Northamptonshire.
+            Tailored sports massage therapy with Jenni, a Level 3 qualified therapist in Higham Ferrers, near Rushden. Appointments from £30, with evening and Saturday availability.
           </p>
           <div className="hero-actions">
             <Link className="button" href={bookingUrl}>Book now <Arrow /></Link>
@@ -159,8 +159,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="trust-strip" aria-label="Jenergie services">
-        <div className="shell trust-inner"><span>Release tension</span><i /><span>Move with confidence</span><i /><span>Support recovery</span><i /><span>Maintain movement</span></div>
+      <section className="trust-strip" aria-label="Why choose Jenergie">
+        <div className="shell trust-inner"><span>Level 3 qualified</span><i /><span>Appointments from £30</span><i /><span>Evenings &amp; Saturdays</span><i /><span>Higham Ferrers, near Rushden</span></div>
       </section>
 
       <section className="home-pages section shell" aria-labelledby="explore-heading">
