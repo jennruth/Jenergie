@@ -30,6 +30,12 @@ export default function ContactPage() {
       </section>
 
       <section>
+        <h2>Opening hours</h2>
+        <p>Monday 9am–5pm · Tuesday 8am–7pm · Wednesday 9am–5pm · Thursday 10am–7pm · Friday 12–4pm · Saturday 9am–4pm · Sunday closed.</p>
+        <p>Appointments are available by booking through Fresha.</p>
+      </section>
+
+      <section>
         <h2>What to include in your message</h2>
         <p>
           Let Jenni know which area you would like help with, along with the days or times that usually work for you. Please keep detailed medical and health information for your consultation. Jenni will reply to discuss the most suitable appointment and confirm availability. Sending a message is an enquiry and does not create a booking until Jenni confirms it with you.
@@ -39,7 +45,7 @@ export default function ContactPage() {
       <section>
         <h2>Before your appointment</h2>
         <p>
-          If it is your first sports massage appointment, allow 55 minutes. This gives time to discuss your needs before treatment. Relevant injuries, health conditions and changes in how you feel will be covered securely as part of your consultation, so please do not include detailed health information in your initial enquiry. Jenergie provides sports massage, not emergency or diagnostic medical care. If you have severe, sudden or worrying symptoms, seek advice from an appropriate healthcare professional or emergency service.
+          If it is your first sports massage appointment, allow 60 minutes. This gives time to discuss your needs before treatment. Relevant injuries, health conditions and changes in how you feel will be covered securely as part of your consultation, so please do not include detailed health information in your initial enquiry. Jenergie provides sports massage, not emergency or diagnostic medical care. If you have severe, sudden or worrying symptoms, seek advice from an appropriate healthcare professional or emergency service.
         </p>
       </section>
 

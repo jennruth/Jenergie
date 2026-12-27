@@ -34,8 +34,8 @@ export const services: Record<ServiceKey, Service> = {
     summary: "Focused, hands-on treatment planned around the areas that feel tight, tired or uncomfortable.",
     description: "Sports massage at Jenergie begins with a conversation about how you feel, how you move and what you would like help with. You do not need to be an athlete. The treatment is adapted to your activity, work and everyday routine.",
     includes: ["A conversation about what is bothering you", "A simple movement assessment where appropriate", "Treatment focused on one or two areas", "Practical aftercare where it may help"],
-    priceSummary: "Sports massage appointments from £35",
-    priceDetail: "Initial appointment: 55 minutes, £45. One area: 30 minutes, £35. Two areas: 60 minutes, £55.",
+    priceSummary: "Sports massage appointments from £30",
+    priceDetail: "Initial Assessment & Treatment: 60 minutes, £45. Focused Sports Massage: 30 minutes, £30. Sports Massage: 60 minutes, £45. Extended Sports Massage: 90 minutes, £65.",
   },
   rm: {
     name: "Recovery and movement",
@@ -45,7 +45,7 @@ export const services: Record<ServiceKey, Service> = {
     description: "Recovery and movement support is a focus within a Jenergie sports massage appointment, not a separate treatment type. Jenni can adapt the session around training, a physically demanding routine or areas that regularly feel restricted.",
     includes: ["Treatment shaped around your current activity", "Attention to muscular tension and movement", "A pace and pressure that are checked with you", "Simple ideas to support recovery between visits"],
     priceSummary: "Included within sports massage appointments",
-    priceDetail: "Choose an initial 55-minute appointment for £45, one area for 30 minutes at £35, or two areas for 60 minutes at £55.",
+    priceDetail: "Choose Initial Assessment & Treatment for 60 minutes at £45, Focused Sports Massage for 30 minutes at £30, Sports Massage for 60 minutes at £45, or Extended Sports Massage for 90 minutes at £65.",
   },
 };
 
@@ -228,7 +228,7 @@ export function LocationPage({ locationKey }: { locationKey: LocationKey }) {
       </section>
       <section>
         <h2>Not sure where to start?</h2>
-        <div><p>Your first sports massage appointment is 55 minutes and costs £45. If you are unsure which sports massage appointment is right for you, contact Jenni and explain what you would like help with.</p><Link className="button button-dark" href={bookingUrl}>Book now <span aria-hidden="true">↗</span></Link></div>
+        <div><p>Your first sports massage appointment is 60 minutes and costs £45. If you are unsure which sports massage appointment is right for you, contact Jenni and explain what you would like help with.</p><Link className="button button-dark" href={bookingUrl}>Book now <span aria-hidden="true">↗</span></Link></div>
       </section>
     </InfoPage>
   );

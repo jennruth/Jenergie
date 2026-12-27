@@ -32,11 +32,11 @@ export default function FaqPage() {
           </details>
           <details>
             <summary>What happens at my first appointment?</summary>
-            <p>Your first sports massage appointment is 55 minutes. We will start by talking about how you are feeling and anything that could affect treatment. I may look at how you move before the massage, and I will check that you are comfortable as we go.</p>
+            <p>Your first sports massage appointment is 60 minutes. We will start by talking about how you are feeling and anything that could affect treatment. I may look at how you move before the massage, and I will check that you are comfortable as we go.</p>
           </details>
           <details>
             <summary>Which sports massage appointment should I choose?</summary>
-            <p>If it is your first visit, choose the 55-minute initial appointment at £45. Follow-up options are one area for 30 minutes at £35, or two areas for 60 minutes at £55. If you are unsure, <Link href="/contact/">contact me</Link> and we can talk it through.</p>
+            <p>If it is your first visit, choose Initial Assessment & Treatment, 60 minutes at £45. Other options are Focused Sports Massage for 30 minutes at £30, Sports Massage for 60 minutes at £45, or Extended Sports Massage for 90 minutes at £65. If you are unsure, <Link href="/contact/">contact me</Link> and we can talk it through.</p>
           </details>
           <details>
             <summary>How do I arrange an appointment?</summary>
