@@ -4,11 +4,14 @@ These are the current prices for sports massage therapy with Jenergie in Higham 
 
 ## Sports massage therapy
 
-- Initial appointment: 55 minutes, £45
-- One area: 30 minutes, £35
-- Two areas: 60 minutes, £55
+- Initial appointment & Treatment: 60 minutes, £45
+- Focused Sports Massage: 30 minutes, £30
+- Sports Massage: 60 minutes, £45
+- Extended Sports Massage: 90 minutes, £65
 
-The initial appointment allows time to discuss what you would like help with before treatment begins. A 30-minute appointment provides focused treatment for one area. A 60-minute appointment allows extended treatment across two areas.
+The initial appointment allows time to discuss what you would like help with before treatment begins, please book this appointment for your first visit.
+A 30-minute appointment provides focused treatment for one area.
+A 60-minute appointment allows extended treatment across two areas.
 
 ## Arranging an appointment
 
