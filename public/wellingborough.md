@@ -9,6 +9,6 @@ Jenergie welcomes Wellingborough clients for sports massage, recovery and moveme
 
 ## Visiting Jenergie
 
-Wellingborough clients can contact Jenni to discuss the right appointment and receive the exact location details before travelling. An initial sports massage is 55 minutes and costs £45. Follow-up appointments begin at £35.
+Wellingborough clients can contact Jenni to discuss the right appointment and receive the exact location details before travelling. Initial Assessment & Treatment is 60 minutes and costs £45. Appointments start from £30.
 
 Use the [contact page](https://jenergie.co.uk/contact/) to make an enquiry.

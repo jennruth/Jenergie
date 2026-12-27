@@ -6,7 +6,7 @@ The session can be adapted after activity or for regular muscular maintenance. R
 
 ## Prices
 
-An initial 55-minute sports massage is £45. One area for 30 minutes is £35, while two areas for 60 minutes is £55.
+Initial Assessment & Treatment: 60 minutes, £45. Focused Sports Massage: 30 minutes, £30. Sports Massage: 60 minutes, £45. Extended Sports Massage: 90 minutes, £65.
 
 ## Travelling from Raunds
 

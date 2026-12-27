@@ -179,7 +179,7 @@ test("answers appointment questions and links to Fresha booking", async () => {
   assert.equal(response.status, 200);
   const html = await response.text();
   assert.match(html, /Do I need to be an athlete to have a sports massage/);
-  assert.match(html, /Your first sports massage appointment is 55 minutes/);
+  assert.match(html, /Your first sports massage appointment is 60 minutes/);
   assert.match(html, /book online with Fresha/);
   assert.match(html, /https:\/\/www\.fresha\.com\/book-now\/jenergie-cf4kpw1p\/all-offer\?share=true(?:&amp;|&)pId=3118329/);
   assert.match(html, /at least 24 hours/);

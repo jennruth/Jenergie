@@ -8,11 +8,11 @@ No. People visit after exercise, because work or everyday routines leave them fe
 
 ## What happens at my first appointment?
 
-The first sports massage appointment is 55 minutes. It begins with a conversation about how you are feeling and anything that could affect treatment. Jenni may look at how you move before the massage and will check that you are comfortable during the session.
+The first sports massage appointment is 60 minutes. It begins with a conversation about how you are feeling and anything that could affect treatment. Jenni may look at how you move before the massage and will check that you are comfortable during the session.
 
 ## Which sports massage appointment should I choose?
 
-The initial 55-minute appointment costs £45. Follow-up options are one area for 30 minutes at £35, or two areas for 60 minutes at £55. Ask Jenni if you are unsure which option fits your needs. See https://jenergie.co.uk/prices/ for current prices.
+Initial Assessment & Treatment is 60 minutes and costs £45. Other options are Focused Sports Massage for 30 minutes at £30, Sports Massage for 60 minutes at £45, or Extended Sports Massage for 90 minutes at £65. Ask Jenni if you are unsure which option fits your needs. See https://jenergie.co.uk/prices/ for current prices.
 
 ## How do I arrange an appointment?
 

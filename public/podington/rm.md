@@ -6,7 +6,7 @@ Recovery and movement work can be included after training, through busy periods 
 
 ## Prices
 
-Choose an initial 55-minute appointment for £45, one area for 30 minutes at £35, or two areas for 60 minutes at £55.
+Choose Initial Assessment & Treatment for 60 minutes at £45, Focused Sports Massage for 30 minutes at £30, Sports Massage for 60 minutes at £45, or Extended Sports Massage for 90 minutes at £65.
 
 ## Travelling from Podington
 
