@@ -138,9 +138,9 @@ for (const route of routes) {
 
   if (
     route === "/prices" &&
-    (!html.includes("Initial appointment") ||
-      !html.includes("55 min") ||
-      !html.includes("£55"))
+    (!html.includes("Initial Assessment") ||
+      !html.includes("60 min") ||
+      !html.includes("£65"))
   ) {
     throw new Error("The exported prices page is missing required Jenergie pricing.");
   }
