@@ -1,6 +1,6 @@
 # Jenergie Sports Massage Therapy
 
-Jenergie provides sports massage therapy in Higham Ferrers, near Rushden, for clients across North Northamptonshire. Appointments are tailored around muscular tension, stiffness, movement and recovery needs.
+Jenergie provides sports massage therapy with Jenni, a Level 3 qualified therapist in Higham Ferrers, near Rushden, for clients across North Northamptonshire. Appointments start from £30, with evening and Saturday availability, and are tailored around muscular tension, stiffness, movement and recovery needs. New clients should start with Initial Assessment & Treatment.
 
 ## Sports massage prices
 

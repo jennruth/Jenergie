@@ -11,3 +11,5 @@ Focused, hands-on treatment is planned around what feels tight or uncomfortable,
 Sports massage may support tired muscles after training, everyday stiffness and movement confidence. This is a focus for your massage, not a separate appointment. Each session starts with a conversation, followed by a simple movement assessment where useful. Jenni then focuses the treatment on what you have discussed and explains any straightforward aftercare.
 
 Contact Jenni at Jen@jenergie.co.uk or 07547 254349 to ask a question or arrange an appointment. Current prices are at https://jenergie.co.uk/prices/.
+
+New clients should start with Initial Assessment & Treatment, so Jenni can understand what you need and plan your treatment properly.
