@@ -8,9 +8,10 @@ Sports massage begins with a conversation about what feels tight, tired or uncom
 
 ## Prices
 
-- Initial appointment: 55 minutes, £45
-- One area: 30 minutes, £35
-- Two areas: 60 minutes, £55
+- Initial Assessment & Treatment: 60 minutes, £45
+- Focused Sports Massage: 30 minutes, £30
+- Sports Massage: 60 minutes, £45
+- Extended Sports Massage: 90 minutes, £65
 
 ## Areas served
 

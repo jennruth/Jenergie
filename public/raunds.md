@@ -9,6 +9,6 @@ Jenergie welcomes Raunds clients for sports massage, recovery and movement suppo
 
 ## Visiting Jenergie
 
-Raunds clients are welcome by appointment. Contact Jenni before travelling so she can confirm the exact location and help you choose the right option. Your first sports massage appointment is 55 minutes and costs £45. Follow-up massage appointments begin at £35.
+Raunds clients are welcome by appointment. Contact Jenni before travelling so she can confirm the exact location and help you choose the right option. Your first sports massage appointment is 60 minutes and costs £45. Appointments start from £30.
 
 Use the [contact page](https://jenergie.co.uk/contact/) to make an enquiry.
