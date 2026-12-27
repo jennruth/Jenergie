@@ -6,7 +6,7 @@ This is a focus within a sports massage appointment, not a separate treatment. I
 
 ## Prices
 
-An initial 55-minute appointment is £45. One-area follow-up treatment is 30 minutes at £35, and two areas for 60 minutes is £55.
+Initial Assessment & Treatment: 60 minutes, £45. Focused Sports Massage: 30 minutes, £30. Sports Massage: 60 minutes, £45. Extended Sports Massage: 90 minutes, £65.
 
 ## Travelling from Irchester
 

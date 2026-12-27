@@ -9,6 +9,6 @@ Jenergie welcomes Podington clients for sports massage, recovery and movement su
 
 ## Visiting Jenergie
 
-Appointments are arranged directly with Jenni, so Podington clients can confirm the exact location and suitable appointment length before travelling. An initial sports massage is 55 minutes and costs £45. Appointments start from £30.
+Appointments are arranged directly with Jenni, so Podington clients can confirm the exact location and suitable appointment length before travelling. Initial Assessment & Treatment is 60 minutes and costs £45. Appointments start from £30.
 
 Use the [contact page](https://jenergie.co.uk/contact/) to ask a question or arrange an appointment.

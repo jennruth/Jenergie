@@ -9,6 +9,6 @@ Jenergie welcomes Irchester clients for sports massage, recovery and movement su
 
 ## Visiting Jenergie
 
-Irchester clients are welcome by appointment. Contact Jenni for the exact location and to discuss the right appointment before setting off. The initial sports massage appointment is 55 minutes and costs £45. Appointments start from £30.
+Irchester clients are welcome by appointment. Contact Jenni for the exact location and to discuss the right appointment before setting off. Initial Assessment & Treatment is 60 minutes and costs £45. Appointments start from £30.
 
 Use the [contact page](https://jenergie.co.uk/contact/) to make an enquiry.
